@@ -1,6 +1,6 @@
 # Debugging and reporting issues
 
-To save both you and I time, before filing an issue against the project please check the following:
+To save both you and I time, before [filing an issue](https://github.com/blairkutz/gmail-delay-send/issues/new) against the project please check the following:
 
 * Read through the [[FAQ|Faq]]
 
