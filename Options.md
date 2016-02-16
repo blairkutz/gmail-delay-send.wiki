@@ -80,6 +80,6 @@ It might take some getting used to, but datejs does a good job parsing :-)
 
 ## Force a run
 
-While learning how Gmail Delay Send works or debugging you might find it useful to not have the script run on a trigger but only a single time. Combined with sending debug logs this is a powerful debugging tool.
+While learning how Gmail Delay Send works or debugging you might find it useful to not have the script run on a trigger but only a single time. Combined with sending debug logs this is a powerful debugging tool.  Press the 'Force Run' button on the settings page to force a single run to occur.
 
 **NOTE:** Be careful when you have the script running on a trigger and forcing runs with this method. Might get some funny errors if you do.
