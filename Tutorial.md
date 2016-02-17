@@ -9,10 +9,9 @@ Once the label has been created follow the steps below:
 * Open Gmail.
 * Compose an email to yourself
 * Set the title as: `Testing Gmail Delay Send`
-* Set the email body to contain:
-`@now`
-
-`Hello World`
+* Set the email body to contain:  
+    `@now`  
+    `Hello World` 
 * Click on the lower right part of the compose pane (little down arrow). `Label -> GmailDelaySend/ToSend`
 * Now close the draft (little 'x' in upper right).
 * Done! The next time your script runs (usually every 5 minutes) your email will be sent!
